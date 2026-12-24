@@ -1,0 +1,59 @@
+{
+ "contact": "Vikram",
+ "avatar": "linear-gradient(135deg,#9FC7A8,#4C7A5A)",
+ "h1": "He wanted to meet<br>at the metro with cash.",
+ "h2": "She sent a<br>Pakka Link instead.",
+ "h2t": 5.6,
+ "typing": [
+  3.6,
+  4.4
+ ],
+ "headsize": 66,
+ "msgs": [
+  [
+   "stamp",
+   "TODAY 6:40 PM",
+   0
+  ],
+  [
+   "them",
+   "Hi! Is the air fryer still available? Does it work well? I can meet at the metro tomorrow and pay cash.",
+   0
+  ],
+  [
+   "me",
+   "Yes, it works perfectly! I'd rather not meet up, but let me send you a video of it running.",
+   1.4
+  ],
+  [
+   "video",
+   "art_fryer.svg",
+   "4:02",
+   2.6
+  ],
+  [
+   "them",
+   "Saw the 4 min video, looks fine to me. Let's do a Pakka Deal!",
+   4.4,
+   true
+  ],
+  [
+   "link",
+   "Pakka Link: Air fryer",
+   "Pre-owned · Courier delivery",
+   5.6,
+   true
+  ],
+  [
+   "them",
+   "Paid! Thank you.",
+   7.0
+  ],
+  [
+   "me",
+   "Thank you! Enjoy it.",
+   8.0
+  ]
+ ],
+ "end": "No meetups<br>with strangers.<br><span>Just a Pakka Link.</span>"
+}

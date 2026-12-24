@@ -33,14 +33,14 @@ def build(spec):
 <div style="position:relative;width:1080px;height:1350px;overflow:hidden;background:{N}">
 <div style="position:absolute;left:380px;top:120px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(38,122,110,.55),rgba(38,122,110,0) 65%)"></div>
 <div style="position:absolute;left:-260px;top:900px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(245,170,73,.16),rgba(245,170,73,0) 65%)"></div>
-<img src="logo_dark.svg" style="position:absolute;left:52px;top:52px;width:130px">
-<div style="position:absolute;left:52px;top:{spec.get("htop",360)}px;width:520px;color:{C}">
- <h1 style="margin:0;font-size:{spec.get("hs",64)}px;line-height:1.04;font-weight:800;letter-spacing:-1.4px">{spec["h1"].replace("<br>"," ")} <span style="color:{O};display:{spec.get("h2disp","inline")}">{spec["h2"].replace("<br>"," ")}</span></h1>
+<div style="position:absolute;left:20px;top:575px;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:20px;font-weight:600;letter-spacing:11px;color:rgba(247,245,239,.42);white-space:nowrap">SECURE PEER-TO-PEER DEALS</div>
+<div style="position:absolute;left:72px;top:{spec.get("htop",360)}px;width:510px;color:{C}">
+ <h1 style="margin:0;font-size:{spec.get("hs",64)}px;line-height:1.04;font-weight:800;letter-spacing:-1.4px">{spec["h1"] if spec.get("keepbr") else spec["h1"].replace("<br>"," ")} <span style="color:{O};display:{spec.get("h2disp","inline")}">{spec["h2"] if spec.get("keepbr") else spec["h2"].replace("<br>"," ")}</span></h1>
  <div style="width:70px;height:6px;border-radius:3px;background:{TL};margin:34px 0 28px"></div>
  <p style="margin:0;font-size:27px;line-height:1.3;font-weight:800;color:{TL}">Pakka Deal protection for any marketplace or chat deal.</p>
 </div>
-<span style="position:absolute;left:52px;bottom:48px;font-size:24px;font-weight:700;color:{TL}">Shake on it. It's Pakka.</span>
-<span style="position:absolute;right:44px;bottom:34px;padding:18px 32px;border-radius:40px;background:{O};color:{N};font-size:27px;font-weight:800">Coming soon on Android</span>
+<div style="position:absolute;left:0;bottom:0;width:1080px;height:190px;background:{C}"></div><img src="lockup.png" style="position:absolute;left:52px;bottom:50px;width:480px">
+<span style="position:absolute;right:52px;bottom:62px;padding:18px 32px;border-radius:40px;background:{O};color:{N};font-size:27px;font-weight:800">Coming soon on Android</span>
 {phone}</div></body></html>'''
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>html,body{{margin:0;background:transparent}}*{{font-family:'DM Sans',sans-serif}}</style></head><body>
 <div style="position:relative;width:1080px;height:1350px">
